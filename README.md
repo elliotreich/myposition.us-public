@@ -26,7 +26,7 @@ All routes are declared in private `app.py` (FastAPI) and verified live via HTTP
 3. **Route** to 3 offices (House + 2 Senate) via each member’s official contact form strategy
 4. **Receipt** — strategy receipt with what was verifiably submitted vs what requires official-origin session
 
-See private `DESIGN.md` and `current-state-audit-2026-08-08.md` for the delivery-boundary audit.
+The delivery-boundary audit remains in the private source repository.
 
 ## Architecture (excerpt)
 
@@ -55,7 +55,7 @@ pytest -q
 python app.py  # FastAPI dev
 ```
 
-Port envs: see `config.py` and `pytest.ini`.
+Runtime configuration remains in the private source repository.
 
 ## Source boundaries
 
